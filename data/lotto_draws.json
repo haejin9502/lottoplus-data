@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-25T00:58:24+09:00",
+  "generatedAt": "2026-11-01T02:15:22+09:00",
   "source": "https://dhlottery.co.kr/lt645/selectPstLt645Info.do",
   "startRound": 1,
-  "endRound": 1247,
-  "drawCount": 1247,
+  "endRound": 1248,
+  "drawCount": 1248,
   "draws": [
     {
       "round": 1,
@@ -19957,6 +19957,22 @@
       "firstPrizeAmount": 3637439250,
       "firstPrizeWinners": 8,
       "firstPrizeTotal": 29099514000
+    },
+    {
+      "round": 1248,
+      "drawDate": "2026-10-31",
+      "numbers": [
+        16,
+        18,
+        27,
+        36,
+        38,
+        42
+      ],
+      "bonus": 22,
+      "firstPrizeAmount": 1933658450,
+      "firstPrizeWinners": 15,
+      "firstPrizeTotal": 29004876750
     }
   ]
 }
